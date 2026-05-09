@@ -1,0 +1,55 @@
+{
+  "name": "@vibe-design/icons",
+  "version": "1.0.0",
+  "description": "@vibe-design/icons 图标库，是@ant-design/icons的补充",
+  "keywords": [
+    "icons"
+  ],
+  "homepage": "http://ui.msxf.vibe-design.test",
+  "bugs": {
+    "url": "https://codelab.vibe-design.com/gc-pbs/gc-ui-fe/-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+http://codelab.vibe-design.com/gc-pbs/gc-ui-fe.git",
+    "branch": "dev-master",
+    "platform": "gitlab"
+  },
+  "license": "MIT",
+  "main": "lib/esm/index",
+  "module": "lib/esm/index.js",
+  "typings": "lib/esm/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "npm run icons && father build",
+    "baseBuild": "father build",
+    "icons": "node ./scripts/generateIcons/index.js",
+    "rm": "rm -rf node_modules"
+  },
+  "dependencies": {
+    "rc-util": "^5.31.1",
+    "@ant-design/colors": "7.1.0",
+    "classnames": "^2.3.2"
+  },
+  "devDependencies": {
+    "lodash": "^4.17.21",
+    "@types/lodash": "^4.17.6",
+    "@types/react": "^19.0.0",
+    "chalk": "4",
+    "cross-env": "^7",
+    "father": "^4.6.8",
+    "fs-extra": "^11.2.0",
+    "typescript": "^5",
+    "babel-plugin-inline-react-svg": "2.0.2"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "sideEffects": [
+    "*.less"
+  ]
+}

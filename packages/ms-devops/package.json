@@ -1,0 +1,101 @@
+{
+  "name": "@msxf/antd-ms-devops",
+  "version": "1.0.0",
+  "description": "DevOps 业务组件库，在@vibe-design/react-pro基础上额外增加部分DevOps组件",
+  "keywords": [
+    "antd",
+    "antd-ms"
+  ],
+  "homepage": "http://ui.msxf.vibe-design.test",
+  "bugs": {
+    "url": "https://codelab.vibe-design.com/gc-pbs/gc-ui-fe/-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+http://codelab.vibe-design.com/gc-pbs/gc-ui-fe.git",
+    "branch": "dev-master",
+    "platform": "gitlab"
+  },
+  "license": "MIT",
+  "sideEffects": [
+    "*.less"
+  ],
+  "main": "lib/esm/index",
+  "module": "lib/esm/index.js",
+  "typings": "lib/esm/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "authors": [
+    "vibe-design"
+  ],
+  "scripts": {
+    "build": "father build",
+    "lint": "pnpm run lint:type && pnpm run lint:eslint && pnpm run lint:prettier",
+    "lint:eslint": "eslint --fix --cache --ext .js,.jsx,.ts,.tsx --format=pretty ./src",
+    "lint:prettier": "prettier --write \"**/*.{js,jsx,tsx,ts,less,md,json}\"",
+    "lint:type": "tsc --project tsconfig.json --noEmit",
+    "release:development": "tsx ./scripts/release-beta-version.ts",
+    "release:beta": "standard-version -p beta --skip.changelog --skip.tag && npm run build && npm publish --tag beta",
+    "version:patch": "jest --silent && standard-version -a -n --release-as patch && git push --follow-tags",
+    "version:minor": "jest --silent && standard-version -a -n --release-as minor && git push --follow-tags",
+    "version:major": "jest --silent && standard-version -a -n --release-as major && git push --follow-tags",
+    "test": "jest --silent",
+    "test:u": "jest -u",
+    "test:coverage": "jest --coverage --silent"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  },
+  "packageManager": "pnpm@10.11.0",
+  "dependencies": {
+    "@vibe-design/react-pro": "workspace:*",
+    "@vibe-design/icons": "workspace:*",
+    "antd": "^6.1.0",
+    "antd-style": "3.7.1",
+    "ahooks": "^3.7.2",
+    "dayjs": "^1.11.11",
+    "axios": "^1.2.0",
+    "classnames": "^2.3.2",
+    "lodash-es": "^4.17.21",
+    "immer": "9.0.6",
+    "crypto-js": "^4.1.1",
+    "path-to-regexp": "^6.2.1",
+    "qs": "^6.11.2"
+  },
+  "devDependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "@testing-library/jest-dom": "^5",
+    "@testing-library/react": "^14",
+    "@testing-library/user-event": "^14",
+    "@types/jest": "^29",
+    "@types/crypto-js": "^4.1.1",
+    "@types/lodash-es": "^4.17.6",
+    "@types/lodash": "^4.17.6",
+    "@types/node": "^22.11.0",
+    "@types/qs": "^6.9.16",
+    "@types/react": "^19.2.1",
+    "@types/react-dom": "^19.2.1",
+    "@types/react-resizable": "^3.0.3",
+    "@types/testing-library__jest-dom": "^5.14.5",
+    "father": "^4.6.8",
+    "glob": "^10.3.3",
+    "jest": "^29",
+    "jest-environment-jsdom": "^29",
+    "jest-transform-stub": "^2.0.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-router": "^7.10.1",
+    "react-router-dom": "^7.10.1",
+    "standard-version": "^9.5.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

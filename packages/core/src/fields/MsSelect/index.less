@@ -1,0 +1,14 @@
+// 带初始值请求可选项，隐藏初始值
+.initial-loading {
+  [class*='-select-selection-item'] {
+    display: none;
+  }
+}
+
+.hide-selected-icon {
+  &:not([class*='-select-item-option-disabled']) {
+    [class*='-select-item-option-state'] {
+      display: none;
+    }
+  }
+}

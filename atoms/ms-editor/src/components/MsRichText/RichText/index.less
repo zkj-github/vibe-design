@@ -1,0 +1,38 @@
+.ms-rich-editor {
+  .w-e-max-length-info {
+    color: #fff;
+    z-index: 1;
+    background-color: rgba(126, 126, 126, 0.49);
+    padding: 0 6px;
+    border-radius: 9px;
+  }
+}
+
+.ms-rich-text {
+  width: 100%;
+  border: 1px solid #d9d9d9;
+
+  &.ms-rich-text-wrapper {
+    &:hover {
+      border-color: #388eff;
+    }
+  }
+
+  &.ms-rich-text-focused,
+  &:focus {
+    border-color: #388eff;
+    box-shadow: 0 0 0 2px #106ffb33;
+    border-right-width: 1px;
+    outline: 0;
+  }
+
+  &.ms-rich-text-status-error {
+    border-color: #ff4d4f;
+    &:hover {
+      border-color: #ff4d4f;
+    }
+    &.ms-rich-text-focused {
+      box-shadow: 0 0 0 2px rgb(255 77 79 / 20%);
+    }
+  }
+}

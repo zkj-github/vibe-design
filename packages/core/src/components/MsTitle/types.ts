@@ -1,0 +1,21 @@
+import type { CSSProperties, ReactNode } from 'react';
+import type { MsActionsProps } from '../MsActions';
+import type { DividerProps } from '@vibe-design/react';
+
+export type MsTitleProps = {
+  title?: ReactNode;
+  titlePrefix?: ReactNode;
+  titleSuffix?: ReactNode;
+  divider?: boolean | DividerProps;
+  titleType?: 'common' | 'gradient' | 'flag' | 'block';
+  titleSize?: 'middle' | 'small' | 'large' | 'XLarge';
+  extra?: MsActionsProps | ReactNode;
+  className?: string;
+  style?: CSSProperties;
+  children?: ReactNode;
+  loading?: boolean;
+  /**
+   * @private 组件库内部使用
+   */
+  ignoreTitleReset?: boolean;
+};

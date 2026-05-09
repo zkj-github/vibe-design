@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./lib",
+    "rootDir": "./",
+    "paths": {
+      "@msxf/antd-ms-cloud": ["./src"],
+      "@msxf/antd-ms-cloud/*": ["./src/*", "./*"]
+    }
+  },
+  "include": [
+    ".fatherrc.ts",
+    "src/**/*",
+    "typing.d.ts",
+    "jest.config.ts",
+    "src/tests/jest-setup.ts"
+  ],
+  "exclude": ["**/node_modules", "**/lib", "**/dist"]
+}

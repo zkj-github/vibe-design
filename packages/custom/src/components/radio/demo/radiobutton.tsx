@@ -1,0 +1,39 @@
+/**
+ * title: 按钮样式
+ * description: 按钮样式的单选组合。
+ */
+
+import React from 'react';
+import type { RadioChangeEvent } from '@vibe-design/react';
+import { Flex, Radio } from '@vibe-design/react';
+
+const onChange = (e: RadioChangeEvent) => {
+  console.log(`radio checked:${e.target.value}`);
+};
+
+const App: React.FC = () => (
+  <Flex vertical gap="middle">
+    <Radio.Group onChange={onChange} defaultValue="a">
+      <Radio.Button value="a">Hangzhou</Radio.Button>
+      <Radio.Button value="b">Shanghai</Radio.Button>
+      <Radio.Button value="c">Beijing</Radio.Button>
+      <Radio.Button value="d">Chengdu</Radio.Button>
+    </Radio.Group>
+    <Radio.Group onChange={onChange} defaultValue="a">
+      <Radio.Button value="a">Hangzhou</Radio.Button>
+      <Radio.Button value="b" disabled>
+        Shanghai
+      </Radio.Button>
+      <Radio.Button value="c">Beijing</Radio.Button>
+      <Radio.Button value="d">Chengdu</Radio.Button>
+    </Radio.Group>
+    <Radio.Group disabled onChange={onChange} defaultValue="a">
+      <Radio.Button value="a">Hangzhou</Radio.Button>
+      <Radio.Button value="b">Shanghai</Radio.Button>
+      <Radio.Button value="c">Beijing</Radio.Button>
+      <Radio.Button value="d">Chengdu</Radio.Button>
+    </Radio.Group>
+  </Flex>
+);
+
+export default App;

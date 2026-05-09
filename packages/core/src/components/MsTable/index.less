@@ -1,0 +1,220 @@
+/* prettier-ignore */
+/* eslint-disable */
+
+.ms-table-column-tooltip {
+  display: flex;
+}
+
+[class*='-table-cell-ellipsis'] .ms-table-column-title-tooltip {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: keep-all;
+}
+
+// 根据 UI 设计调整样式
+[class*='-table-thead'] > tr > th {
+  font-weight: 400;
+  background: #f7f8fa;
+}
+
+// expandable 异步加载 loading icon
+[class*='-table-row-indent'] + [class*='-table-row-expand-loading-container'] {
+  position: relative;
+  display: inline-block;
+  float: left;
+  margin-top: 3px;
+  margin-right: 9px;
+  margin-left: 2px;
+  font-size: 14px;
+}
+
+[class*='-table'][class*='-table-small']
+  [class*='-table-tbody']
+  [class*='-table-wrapper']:only-child
+  [class*='-table'] {
+  margin: 0;
+}
+
+/** 开启 borderedHead 之后，去掉 td 之间的边框 */
+.ms-table-bordered-thead {
+  // [class*="-table"][class*="-table-bordered"] > [class*="-table-container"] > [class*="-table-content"] > table > thead > tr > th,
+  // [class*="-table"][class*="-table-bordered"] > [class*="-table-container"] > [class*="-table-header"] > table > thead > tr > th,
+  // [class*="-table"][class*="-table-bordered"] > [class*="-table-container"] > [class*="-table-body"] > table > thead > tr > th,
+  // [class*="-table"][class*="-table-bordered"] > [class*="-table-container"] > [class*="-table-summary"] > table > thead > tr > th,
+
+  /* ----------------------------- 去掉 td 的边框 -------------------------------------------- */
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > tbody
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > tbody
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > tbody
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > tbody
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > tfoot
+    > tr
+    > th:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > tfoot
+    > tr
+    > th:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > tfoot
+    > tr
+    > th:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > tfoot
+    > tr
+    > th:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > tfoot
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > tfoot
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > tfoot
+    > tr
+    > td:not(:last-child),
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > tfoot
+    > tr
+    > td:not(:last-child) {
+    border-right-color: transparent;
+  }
+
+  // ------------------- column.fixed=right 也有边框，要去掉 -----------------------------
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > thead
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > thead
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > thead
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > thead
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > tbody
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > tbody
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > tbody
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > tbody
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-content']
+    > table
+    > tfoot
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-header']
+    > table
+    > tfoot
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-body']
+    > table
+    > tfoot
+    > tr
+    > [class*='-table-cell-fix-right-first']::after,
+  [class*='-table'][class*='-table-bordered']
+    > [class*='-table-container']
+    > [class*='-table-summary']
+    > table
+    > tfoot
+    > tr
+    > [class*='-table-cell-fix-right-first']::after {
+    border-right-color: transparent;
+  }
+}

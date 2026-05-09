@@ -1,0 +1,27 @@
+import React from 'react';
+import { Radio } from '@vibe-design/react';
+
+import SemanticPreview from '../../../common/SemanticPreview';
+
+const locale = {
+  root: '根元素，包含布局样式、鼠标样式、禁用状态文字颜色等基础容器样式',
+  icon: '选中框元素，包含圆角样式、过渡动画、边框样式、悬停状态、焦点状态等交互样式',
+  label: '文本元素，包含内边距、文字颜色、禁用状态、对齐方式等文本样式',
+};
+
+const App: React.FC = () => {
+  return (
+    <SemanticPreview
+      componentName="Radio"
+      semantics={[
+        { name: 'root', desc: locale.root, version: '6.0.0' },
+        { name: 'icon', desc: locale.icon, version: '6.0.0' },
+        { name: 'label', desc: locale.label, version: '6.0.0' },
+      ]}
+    >
+      <Radio>Radio</Radio>
+    </SemanticPreview>
+  );
+};
+
+export default App;

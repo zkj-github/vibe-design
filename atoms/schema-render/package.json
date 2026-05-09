@@ -1,0 +1,42 @@
+{
+  "name": "@vibe-design/schema-render",
+  "version": "1.0.0",
+  "description": "@vibe-design/schema-render 是一个通用型 schema 转 React 组件的工具组件。",
+  "license": "MIT",
+  "main": "dist/esm/index",
+  "module": "dist/esm/index.js",
+  "unpkg": "dist/umd/schema-render.min.js",
+  "typings": "dist/esm/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "start": "dumi dev",
+    "docs:build": "dumi build",
+    "build": "father build",
+    "test": "jest --silent",
+    "test:coverage": "jest --coverage --silent"
+  },
+  "keywords": [
+    "@vibe-design/schema-render",
+    "react schema render",
+    "json schema",
+    "schema renderer",
+    "react",
+    "renderer",
+    "render",
+    "schema"
+  ],
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5",
+    "@testing-library/react": "^14",
+    "@umijs/plugin-antd": "^0.9.1",
+    "babel-plugin-import": "^1.13.3",
+    "dumi": "^2.4.20",
+    "father": "^4.6.8"
+  }
+}

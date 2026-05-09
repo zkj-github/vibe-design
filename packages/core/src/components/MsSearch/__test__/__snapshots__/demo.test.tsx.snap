@@ -1,0 +1,624 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch action.tsx 1`] = `
+<div>
+  <div
+    class="ant-card css-dev-only-do-not-override-xbngoj css-var-root"
+    style="margin-bottom: 20px;"
+  >
+    <div
+      class="ant-card-body"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              reload - 刷新
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              reloadAndRest - 刷新并重置页码
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              search - 搜索 
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              reset - 重置
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch basic.tsx 1`] = `<div />`;
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch layout.tsx 1`] = `
+<div>
+  <div
+    class="ant-card css-dev-only-do-not-override-xbngoj css-var-root"
+    style="margin-bottom: 20px;"
+  >
+    <div
+      class="ant-card-body"
+    >
+      <form
+        class="ant-form ant-form-inline css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj"
+      >
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="卡片包裹"
+              >
+                卡片包裹
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="标题"
+              >
+                标题
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="菜单"
+              >
+                菜单
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="创建按钮"
+              >
+                创建按钮
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="筛选栏"
+              >
+                筛选栏
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="工具栏（额外）"
+              >
+                工具栏（额外）
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="创建按钮 + 筛选栏 + 工具栏"
+              >
+                创建按钮 + 筛选栏 + 工具栏
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="ant-form-item css-var-root ant-form-css-var css-dev-only-do-not-override-xbngoj ant-form-item-inline"
+        >
+          <div
+            class="ant-row ant-form-item-row css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <div
+              class="ant-col ant-form-item-label css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <label
+                class=""
+                title="分页器"
+              >
+                分页器
+              </label>
+            </div>
+            <div
+              class="ant-col ant-form-item-control css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <div
+                class="ant-form-item-control-input"
+              >
+                <div
+                  class="ant-form-item-control-input-content"
+                >
+                  <button
+                    aria-checked="true"
+                    class="ant-switch acss-pnaj1o css-dev-only-do-not-override-xbngoj css-var-root ant-switch-checked"
+                    role="switch"
+                    type="button"
+                  >
+                    <div
+                      class="ant-switch-handle"
+                    />
+                    <span
+                      class="ant-switch-inner"
+                    >
+                      <span
+                        class="ant-switch-inner-checked"
+                      />
+                      <span
+                        class="ant-switch-inner-unchecked"
+                      />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch loading.tsx 1`] = `<div />`;
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch polling.tsx 1`] = `<div />`;
+
+exports[`MsSearch 组件 demo 测试 正确渲染 MsSearch type.tsx 1`] = `
+<div>
+  <div
+    class="ant-card css-dev-only-do-not-override-xbngoj css-var-root"
+    style="margin-bottom: 20px;"
+  >
+    <div
+      class="ant-card-body"
+    >
+      <div
+        class="ant-row ant-row-middle css-dev-only-do-not-override-xbngoj css-var-root"
+      >
+        <div
+          class="ant-radio-group ant-radio-group-outline acss-osm25i css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+        >
+          <label
+            class="ant-radio-wrapper ant-radio-wrapper-checked acss-10u60qo css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+          >
+            <span
+              class="ant-radio ant-wave-target ant-radio-checked"
+            >
+              <input
+                checked=""
+                class="ant-radio-input"
+                name="test-id"
+                type="radio"
+                value="query"
+              />
+              <span
+                class="ant-radio-inner"
+              />
+            </span>
+            <span
+              class="ant-radio-label"
+            >
+              query（前管常规场景）
+            </span>
+          </label>
+          <label
+            class="ant-radio-wrapper acss-10u60qo css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+          >
+            <span
+              class="ant-radio ant-wave-target"
+            >
+              <input
+                class="ant-radio-input"
+                name="test-id"
+                type="radio"
+                value="filter"
+              />
+              <span
+                class="ant-radio-inner"
+              />
+            </span>
+            <span
+              class="ant-radio-label"
+            >
+              filter（前管复杂场景）
+            </span>
+          </label>
+          <label
+            class="ant-radio-wrapper acss-10u60qo css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+          >
+            <span
+              class="ant-radio ant-wave-target"
+            >
+              <input
+                class="ant-radio-input"
+                name="test-id"
+                type="radio"
+                value="light-query"
+              />
+              <span
+                class="ant-radio-inner"
+              />
+            </span>
+            <span
+              class="ant-radio-label"
+            >
+              light-query（前管简单场景，无工具栏）
+            </span>
+          </label>
+          <label
+            class="ant-radio-wrapper acss-10u60qo css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+          >
+            <span
+              class="ant-radio ant-wave-target"
+            >
+              <input
+                class="ant-radio-input"
+                name="test-id"
+                type="radio"
+                value="light-query-right"
+              />
+              <span
+                class="ant-radio-inner"
+              />
+            </span>
+            <span
+              class="ant-radio-label"
+            >
+              light-query-right（前管简单场景，搜索靠右）
+            </span>
+          </label>
+          <label
+            class="ant-radio-wrapper acss-10u60qo css-dev-only-do-not-override-xbngoj css-var-root ant-radio-css-var"
+          >
+            <span
+              class="ant-radio ant-wave-target"
+            >
+              <input
+                class="ant-radio-input"
+                name="test-id"
+                type="radio"
+                value="search"
+              />
+              <span
+                class="ant-radio-inner"
+              />
+            </span>
+            <span
+              class="ant-radio-label"
+            >
+              search（后管场景）
+            </span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

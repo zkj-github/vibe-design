@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@vibe-design/icons": ["src"],
+      "@vibe-design/icons/*": ["src/*", "*"]
+    }
+  },
+  "include": [".fatherrc.ts", "src/**/*", "typings.d.ts"],
+  "exclude": ["node_modules", "build", "scripts"]
+}

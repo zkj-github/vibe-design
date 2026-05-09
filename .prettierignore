@@ -1,0 +1,43 @@
+**/*.svg
+**/*.ejs
+**/*.html
+
+# dumi
+.dumi/tmp
+.dumi/tmp-production
+
+# umi
+.umi
+.umi-production
+.umi-test
+
+# output
+dist
+lib
+coverage
+
+# lock
+pnpm-lock.yaml
+
+src/guide/CHANGELOG.md
+
+# docs
+src/standard/*.md
+src/wiki/standard-development/*.md
+
+# components
+packages/core/src/components/MsDescriptions/index.md
+packages/core/src/components/MsForm/index.$tab-example.md
+packages/core/src/components/MsDrawer/index.md
+packages/core/src/components/MsModal/index.md
+packages/core/src/components/MsActions/index.md
+packages/core/src/components/MsTitle/index.md
+packages/core/src/components/MsCopy/index.md
+
+# fields
+packages/core/src/fields/MsDate/index.md
+packages/core/src/fields/MsDate/index.md
+packages/core/src/fields/MsDateRange/index.md
+packages/core/src/fields/MsGroup/index.md
+packages/core/src/fields/MsCollapse/index.md
+

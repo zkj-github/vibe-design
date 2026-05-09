@@ -1,0 +1,15 @@
+module.exports = {
+  // ts
+  'atoms/**/*.ts?(x)': () => 'npm run lint:type',
+  'packages/**/*.ts?(x)': () => 'npm run lint:type',
+  // eslint
+  'atoms/**/*.(ts|js)?(x)': (filenames) =>
+    `eslint --fix ${filenames.map((each) => '"' + each + '"').join(' ')}`,
+  'packages/**/*.(ts|js)?(x)': (filenames) =>
+    `eslint --fix ${filenames.map((each) => '"' + each + '"').join(' ')}`,
+  // prettier
+  'atoms/**/*.(js|ts|jsx|tsx|css|less|json)': (filenames) =>
+    `prettier --write ${filenames.map((each) => '"' + each + '"').join(' ')}`,
+  'packages/**/*.(js|ts|jsx|tsx|css|less|json)': (filenames) =>
+    `prettier --write ${filenames.map((each) => '"' + each + '"').join(' ')}`,
+};

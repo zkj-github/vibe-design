@@ -1,0 +1,36 @@
+.preset-tags[class*='-select-disabled'][class*='-select']:not([class*='-select-customize-input'])
+  [class*='-select-selector'] {
+  color: rgba(0, 0, 0, 0.85);
+  cursor: auto;
+}
+
+.preset-tags-list-add-btn[class*='-btn-link'] {
+  padding: 0;
+}
+
+.preset-tags-list-add-btn-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preset-tags-list-add-icon {
+  background: rgb(234, 243, 255);
+  border-radius: 100%;
+  width: 16px;
+  max-width: 16px;
+  min-width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  position: relative;
+  & svg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.preset-tags-list-add-text {
+  line-height: 16px;
+}

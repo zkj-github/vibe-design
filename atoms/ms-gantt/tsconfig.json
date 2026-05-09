@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@msxf/ms-gantt": ["src"],
+      "@msxf/ms-gantt/*": ["src/*", "*"],
+      "@vibe-design/react-pro": ["../../packages/core/src"],
+      "@vibe-design/react-pro/*": ["../../packages/core/src/*", "*"]
+    }
+  },
+  "include": [".dumirc.ts", ".fatherrc.ts", "src/**/*", "typing.d.ts", "src/tests/jest-setup.ts"]
+}

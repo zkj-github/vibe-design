@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@msxf/ms-flow": ["src"],
+      "@msxf/ms-flow/*": ["src/*", "*"]
+    }
+  },
+  "include": [".dumirc.ts", ".fatherrc.ts", "src/**/*", "typing.d.ts", "src/tests/jest-setup.ts"]
+}

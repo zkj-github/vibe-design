@@ -1,0 +1,1151 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus basic.tsx 1`] = `
+<div>
+  <div>
+    <div
+      class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
+    >
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(18, 176, 44);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            success
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round ms-status-processing"
+            style="background-color: rgb(0, 110, 255);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            processing
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(245, 69, 69);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            error
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(255, 136, 0);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            warning
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(194, 198, 204);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            default
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-horizontal ant-divider-rail"
+    role="separator"
+  />
+  <div>
+    <div
+      class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
+    >
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(245, 69, 69);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            red
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(255, 128, 0);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            coral
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(201, 168, 3);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            darkKhaki
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(18, 176, 44);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            green
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(0, 110, 255);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            royalBlue
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(8, 173, 167);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            cadetBlue
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(194, 198, 204);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            darkGrey
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(11, 113, 163);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            steelBlue
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(128, 78, 245);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            blueViolet
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(214, 84, 148);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            mediumVioletRed
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(214, 84, 148);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            mediumVioletRed
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(120, 149, 57);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            yellowGreen
+          </span>
+        </div>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <div
+          class="ms-status"
+        >
+          <span
+            class="ms-status-round"
+            style="background-color: rgb(49, 64, 173);"
+          />
+          <span
+            class="ms-status-text"
+          >
+            darkBlue
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus lightTag.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(18, 176, 44);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          success
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(0, 110, 255);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          processing
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(245, 69, 69);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          error
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(255, 136, 0);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          warning
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          default
+        </span>
+      </span>
+    </div>
+  </div>
+  <div
+    class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-horizontal ant-divider-rail"
+    role="separator"
+  />
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(235, 91, 84);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          red
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(240, 145, 48);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          coral
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(202, 181, 74);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkKhaki
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(64, 179, 103);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          green
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(82, 139, 255);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          royalBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(36, 174, 169);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          cadetBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(70, 79, 92); background-color: rgb(230, 232, 235);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkGrey
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(59, 141, 181);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          steelBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(158, 126, 233);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          blueViolet
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(205, 95, 122);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          mediumVioletRed
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(121, 163, 78);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          yellowGreen
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 255, 255); background-color: rgb(103, 113, 188);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkBlue
+        </span>
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-page.tsx 1`] = `
+<div>
+  <div
+    class="ant-card ant-card-bordered css-dev-only-do-not-override-xbngoj css-var-root"
+  >
+    <div
+      class="ant-card-body"
+      style="padding: 16px;"
+    >
+      <div
+        class="ms-page"
+      >
+        <div
+          class="ms-title-container"
+        >
+          <div
+            class="ms-title"
+          >
+            <div
+              class="ant-skeleton ant-skeleton-element ant-skeleton-active css-dev-only-do-not-override-xbngoj css-var-root"
+            >
+              <span
+                class="ant-skeleton-input"
+                style="height: 28.28px; display: flex;"
+              />
+            </div>
+          </div>
+          <div
+            class="ant-skeleton ant-skeleton-element ant-skeleton-active css-dev-only-do-not-override-xbngoj css-var-root"
+          >
+            <span
+              class="ant-skeleton-input"
+              style="height: 28.28px; display: flex;"
+            />
+          </div>
+        </div>
+        <div
+          class="ant-skeleton ant-skeleton-active css-dev-only-do-not-override-xbngoj css-var-root"
+        >
+          <div
+            class="ant-skeleton-section"
+          >
+            <h3
+              class="ant-skeleton-title"
+              style="width: 38%;"
+            />
+            <ul
+              class="ant-skeleton-paragraph"
+            >
+              <li />
+              <li />
+              <li
+                style="width: 61%;"
+              />
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus ms-table.tsx 1`] = `<div />`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus size.tsx 1`] = `
+<div>
+  <div>
+    <div
+      class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      style="flex-wrap: wrap;"
+    >
+      <div
+        class="ant-space-item"
+      >
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-xm css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            迷你尺寸
+          </span>
+        </span>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-sm css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            默认尺寸
+          </span>
+        </span>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-m css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            中型尺寸
+          </span>
+        </span>
+      </div>
+      <div
+        class="ant-space-item"
+      >
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-tag-lg css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            大型尺寸
+          </span>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(18, 176, 44); background: rgba(18, 176, 44, 0.1);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          success
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(0, 110, 255); background: rgba(0, 110, 255, 0.1);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          processing
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(245, 69, 69); background: rgba(245, 69, 69, 0.1);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          error
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 136, 0); background: rgba(255, 136, 0, 0.1);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          warning
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          default
+        </span>
+      </span>
+    </div>
+  </div>
+  <div
+    class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-horizontal ant-divider-rail"
+    role="separator"
+  />
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(245, 69, 69); background: rgb(254, 241, 240);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          red
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(255, 128, 0); background: rgb(255, 244, 232);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          coral
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(201, 168, 3); background: rgb(255, 251, 232);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkKhaki
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(18, 176, 44); background: rgb(236, 249, 238);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          green
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(0, 110, 255); background: rgb(234, 243, 255);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          royalBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(8, 173, 167); background: rgb(232, 250, 250);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          cadetBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkGrey
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(11, 113, 163); background: rgb(234, 243, 247);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          steelBlue
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(128, 78, 245); background: rgb(242, 237, 254);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          blueViolet
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          mediumVioletRed
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(214, 84, 148); background: rgb(251, 238, 244);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          mediumVioletRed
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(120, 149, 57); background: rgb(243, 246, 237);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          yellowGreen
+        </span>
+      </span>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <span
+        class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+        style="color: rgb(49, 64, 173); background: rgb(236, 238, 247);"
+      >
+        <span
+          class="ms-status-text"
+        >
+          darkBlue
+        </span>
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsStatus 组件 demo 测试 正确渲染 MsStatus tag-type.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-root"
+    style="flex-wrap: wrap;"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <div>
+        <h3>
+          基础标签
+        </h3>
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            标签一
+          </span>
+        </span>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div>
+        <h3>
+          省略文本的标签
+        </h3>
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag ms-status-ellipsis css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            可省略文本的标签
+          </span>
+        </span>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div>
+        <h3>
+          带删除的标签
+        </h3>
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            class="ms-status-text"
+          >
+            标签
+          </span>
+          <span
+            aria-label="Close"
+            class="anticon anticon-close ant-tag-close-icon"
+            role="img"
+            tabindex="-1"
+          >
+            <svg
+              aria-hidden="true"
+              data-icon="close"
+              fill="currentColor"
+              fill-rule="evenodd"
+              focusable="false"
+              height="1em"
+              viewBox="64 64 896 896"
+              width="1em"
+            >
+              <path
+                d="M799.86 166.31c.02 0 .04.02.08.06l57.69 57.7c.04.03.05.05.06.08a.12.12 0 010 .06c0 .03-.02.05-.06.09L569.93 512l287.7 287.7c.04.04.05.06.06.09a.12.12 0 010 .07c0 .02-.02.04-.06.08l-57.7 57.69c-.03.04-.05.05-.07.06a.12.12 0 01-.07 0c-.03 0-.05-.02-.09-.06L512 569.93l-287.7 287.7c-.04.04-.06.05-.09.06a.12.12 0 01-.07 0c-.02 0-.04-.02-.08-.06l-57.69-57.7c-.04-.03-.05-.05-.06-.07a.12.12 0 010-.07c0-.03.02-.05.06-.09L454.07 512l-287.7-287.7c-.04-.04-.05-.06-.06-.09a.12.12 0 010-.07c0-.02.02-.04.06-.08l57.7-57.69c.03-.04.05-.05.07-.06a.12.12 0 01.07 0c.03 0 .05.02.09.06L512 454.07l287.7-287.7c.04-.04.06-.05.09-.06a.12.12 0 01.07 0z"
+              />
+            </svg>
+          </span>
+        </span>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div>
+        <h3>
+          可选中的标签
+        </h3>
+        <span
+          class="ant-tag ant-tag-checkable css-dev-only-do-not-override-xbngoj css-var-root"
+        >
+          <span>
+            <span
+              class="ms-status-text"
+            >
+              未选标签
+            </span>
+          </span>
+        </span>
+        <span
+          class="ant-tag ant-tag-checkable ant-tag-checkable-checked css-dev-only-do-not-override-xbngoj css-var-root"
+          style="background: rgb(0, 110, 255);"
+        >
+          <span>
+            <span
+              class="ms-status-text"
+            >
+              选中标签
+            </span>
+          </span>
+        </span>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div>
+        <h3>
+          带图标的标签
+        </h3>
+        <span
+          class="ant-tag ant-tag-filled ms-status-tag css-dev-only-do-not-override-xbngoj css-var-root"
+          style="color: rgb(70, 79, 92); background: rgb(240, 241, 242);"
+        >
+          <span
+            aria-label="account-book"
+            class="anticon anticon-account-book"
+            role="img"
+          >
+            <svg
+              aria-hidden="true"
+              data-icon="account-book"
+              fill="currentColor"
+              focusable="false"
+              height="1em"
+              viewBox="64 64 896 896"
+              width="1em"
+            >
+              <path
+                d="M880 184H712v-64c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v64H384v-64c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v64H144c-17.7 0-32 14.3-32 32v664c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V216c0-17.7-14.3-32-32-32zm-40 656H184V256h128v48c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8v-48h256v48c0 4.4 3.6 8 8 8h56c4.4 0 8-3.6 8-8v-48h128v584zM639.5 414h-45c-3 0-5.8 1.7-7.1 4.4L514 563.8h-2.8l-73.4-145.4a8 8 0 00-7.1-4.4h-46c-1.3 0-2.7.3-3.8 1-3.9 2.1-5.3 7-3.2 10.9l89.3 164h-48.6c-4.4 0-8 3.6-8 8v21.3c0 4.4 3.6 8 8 8h65.1v33.7h-65.1c-4.4 0-8 3.6-8 8v21.3c0 4.4 3.6 8 8 8h65.1V752c0 4.4 3.6 8 8 8h41.3c4.4 0 8-3.6 8-8v-53.8h65.4c4.4 0 8-3.6 8-8v-21.3c0-4.4-3.6-8-8-8h-65.4v-33.7h65.4c4.4 0 8-3.6 8-8v-21.3c0-4.4-3.6-8-8-8h-49.1l89.3-164.1c.6-1.2 1-2.5 1-3.8.1-4.4-3.4-8-7.9-8z"
+              />
+            </svg>
+          </span>
+          <span>
+            <span
+              class="ms-status-text"
+            >
+              已逾期
+            </span>
+          </span>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,50 @@
+{
+  "name": "@msxf/request-ms",
+  "version": "1.0.0",
+  "description": "@msxf/request-ms 请求库",
+  "keywords": [
+    "request"
+  ],
+  "homepage": "http://ui.msxf.vibe-design.test",
+  "bugs": {
+    "url": "https://codelab.vibe-design.com/gc-pbs/gc-ui-fe/-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+http://codelab.vibe-design.com/gc-pbs/gc-ui-fe.git",
+    "branch": "dev-master",
+    "platform": "gitlab"
+  },
+  "license": "MIT",
+  "main": "lib/esm/index",
+  "module": "lib/esm/index.js",
+  "typings": "lib/esm/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "father build",
+    "rm": "rm -rf node_modules"
+  },
+  "dependencies": {
+    "axios": "^1.2.0",
+    "dayjs": "^1.11.13",
+    "moment": "^2.29.2",
+    "lodash-es": "^4.17.21",
+    "antd": "^6.1.1",
+    "crypto-js": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.6",
+    "cross-env": "^7",
+    "father": "^4.6.8",
+    "typescript": "^5",
+    "@types/crypto-js": "^4.1.1"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "sideEffects": false
+}

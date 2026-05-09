@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@@/*": ["./.dumi/tmp/*"],
+      "@vibe-design/react/*": ["./packages/custom/src/*", "./*"],
+      "@vibe-design/react-pro/*": ["./packages/core/src/*", "./*"],
+      "@msxf/antd-ms-cloud/*": ["./packages/ms-cloud/src/*", "./*"],
+      "@msxf/antd-ms-devops/*": ["./packages/ms-devops/src/*", "./*"]
+    }
+  },
+  "include": [".dumi/theme*/**/*", ".dumirc.ts", "typing.d.ts", "jest.config.ts"],
+  "exclude": ["packages", ".dumi/tmp*/**/*"]
+}

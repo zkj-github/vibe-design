@@ -1,0 +1,83 @@
+//非卡片布局
+.ms-tabs:not([class*='-tabs-card']) {
+  // 水平布局
+
+  &[class*='-tabs-top'] {
+    > [class*='-tabs-tab'] {
+      padding: 9px 0;
+      color: #78858f;
+      font-size: 14px;
+    }
+  }
+  //左右布局
+  &[class*='-tabs-left'] {
+    [class*='-tabs-nav-list'] {
+      padding: 0 16px;
+      > [class*='-tabs-tab'] {
+        padding: 6px 8px;
+        color: #78858f;
+        font-size: 14px;
+        line-height: 20px;
+        &:hover {
+          color: #20242e;
+          background: #f7f8fa;
+          border-radius: 4px;
+        }
+      }
+      [class*='-tabs-tab'] + [class*='-tabs-tab'] {
+        margin-top: 4px;
+      }
+    }
+
+    [class*='-tabs-nav'] [class*='-tabs-ink-bar'],
+    div > [class*='-tabs-nav'] [class*='-tabs-ink-bar'] {
+      left: 16px;
+      height: 14px !important;
+      margin-top: 0px;
+    }
+  }
+}
+//卡片布局
+.ms-tabs[class*='-tabs-card'] {
+  [class*='-tabs-nav-list'] {
+    > [class*='-tabs-nav'] [class*='-tabs-tab']:not([class*='-tabs-tab-active']),
+    & > div > [class*='-tabs-nav'] [class*='-tabs-tab']:not([class*='-tabs-tab-active']) {
+      background-color: #f7f8fa;
+    }
+    > [class*='-tabs-tab'] {
+      padding: 5px 15px !important;
+      color: #464f5c;
+      font-size: 14px;
+      line-height: 20px;
+      border-radius: 4px 4px 0 0 !important;
+      font-family: -apple-system, BlinkMacSystemFont, 'Cascadia Code', 'Consolas', 'Segoe UI',
+        Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    }
+  }
+
+  [class*='-tabs-tab-active'] {
+    [class*='-tabs-tab-btn'] {
+      color: #20242e;
+      font-weight: 500;
+    }
+  }
+  [class*='-tabs-tab'] + [class*='-tabs-tab'] {
+    margin-left: 4px !important;
+  }
+  [class*='-tabs-tab-remove'] {
+    margin-left: 4px;
+    padding: 0 2px;
+    font-size: 10px;
+  }
+  [class*='-tabs-nav-add'] {
+    min-width: 32px;
+    margin-left: 4px;
+  }
+  [class*='-tabs-nav'] {
+    [class*='-tabs-nav-more'] {
+      padding-top: 5px !important;
+      padding-bottom: 5px !important;
+    }
+  }
+}

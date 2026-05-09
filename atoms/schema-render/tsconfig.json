@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@vibe-design/schema-render": ["./src/index.tsx"],
+      "@@/*": ["./src/.umi/*"]
+    }
+  },
+  "exclude": ["node_modules", "lib", "es", "dist", "typings", "docs"]
+}

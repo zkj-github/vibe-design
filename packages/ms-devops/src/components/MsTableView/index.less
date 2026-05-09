@@ -1,0 +1,36 @@
+.ms-table-view {
+  display: flex;
+  height: 100vh;
+  background-color: #fff;
+
+  .ms-table-view-content {
+    flex: 1;
+    height: 100%;
+    padding: 16px 16px 16px 0;
+    overflow: hidden auto;
+  }
+}
+
+.ms-view-tabs-wrapper {
+  [class*='-tabs-nav-more'] {
+    display: none;
+    padding-top: 0 !important;
+  }
+
+  [class*='-tabs-nav'] {
+    height: 40px;
+
+    [class*='-tabs-tab'] {
+      height: 40px;
+      padding-bottom: 0px;
+    }
+
+    [class*='-tabs-extra-content'] {
+      height: 40px;
+    }
+
+    [class*='-tabs-tab'] {
+      padding-top: 0 !important;
+    }
+  }
+}

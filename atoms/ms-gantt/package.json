@@ -1,0 +1,51 @@
+{
+  "name": "@msxf/ms-gantt",
+  "version": "1.0.0",
+  "description": "@msxf/ms-gantt 甘特图组件",
+  "keywords": [
+    "gantt",
+    "@msxf/ms-gantt"
+  ],
+  "homepage": "http://ui.msxf.vibe-design.test",
+  "bugs": {
+    "url": "https://codelab.vibe-design.com/gc-pbs/gc-ui-fe/-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+http://codelab.vibe-design.com/gc-pbs/gc-ui-fe.git",
+    "branch": "dev-master",
+    "platform": "gitlab"
+  },
+  "license": "MIT",
+  "main": "src/index.ts",
+  "publishConfig": {
+    "main": "lib/esm/index"
+  },
+  "module": "lib/esm/index.js",
+  "typings": "lib/esm/index.d.ts",
+  "files": [
+    "lib/esm",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "father build",
+    "prepublishOnly": "npm run build",
+    "test": "jest",
+    "test:coverage": "jest --coverage --silent"
+  },
+  "author": "vibe-design",
+  "dependencies": {
+    "@visactor/vtable": "^1.18.3",
+    "@visactor/vtable-gantt": "^1.18.3",
+    "ahooks": "^3.8.4",
+    "dayjs": "1.11.13",
+    "lodash-es": "^4.17.21"
+  },
+  "devDependencies": {
+    "father": "^4.6.8",
+    "react": "^18.0.0"
+  },
+  "sideEffects": [
+    "*.less"
+  ]
+}

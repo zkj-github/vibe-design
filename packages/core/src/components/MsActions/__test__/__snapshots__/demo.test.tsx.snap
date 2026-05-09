@@ -1,0 +1,1022 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions basic.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-vertical ant-space-gap-row-large ant-space-gap-col-large css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <div
+        aria-label="segmented control"
+        aria-orientation="horizontal"
+        class="ant-segmented css-dev-only-do-not-override-xbngoj css-var-root"
+        role="radiogroup"
+        tabindex="0"
+      >
+        <div
+          class="ant-segmented-group"
+        >
+          <label
+            class="ant-segmented-item"
+          >
+            <input
+              class="ant-segmented-item-input"
+              name="test-id"
+              type="radio"
+            />
+            <div
+              class="ant-segmented-item-label"
+              title="1"
+            >
+              1
+            </div>
+          </label>
+          <label
+            class="ant-segmented-item ant-segmented-item-selected"
+          >
+            <input
+              checked=""
+              class="ant-segmented-item-input"
+              name="test-id"
+              type="radio"
+            />
+            <div
+              class="ant-segmented-item-label"
+              title="2"
+            >
+              2
+            </div>
+          </label>
+          <label
+            class="ant-segmented-item"
+          >
+            <input
+              class="ant-segmented-item-input"
+              name="test-id"
+              type="radio"
+            />
+            <div
+              class="ant-segmented-item-label"
+              title="3"
+            >
+              3
+            </div>
+          </label>
+          <label
+            class="ant-segmented-item"
+          >
+            <input
+              class="ant-segmented-item-input"
+              name="test-id"
+              type="radio"
+            />
+            <div
+              class="ant-segmented-item-label"
+              title="4"
+            >
+              4
+            </div>
+          </label>
+          <label
+            class="ant-segmented-item"
+          >
+            <input
+              class="ant-segmented-item-input"
+              name="test-id"
+              type="radio"
+            />
+            <div
+              class="ant-segmented-item-label"
+              title="5"
+            >
+              5
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮1"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮1
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮2"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮2
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              <span>
+                更多
+              </span>
+              <span
+                class="anticon"
+                role="img"
+              />
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions button.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link acss-1v31ter"
+            type="button"
+          >
+            <span>
+              按钮
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link acss-1v31ter"
+            type="button"
+          >
+            <span>
+              提示
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link acss-6pcytd"
+            disabled=""
+            type="button"
+          >
+            <span>
+              禁用
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              按 钮
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            type="button"
+          >
+            <span>
+              提 示
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-nxysfx"
+            disabled=""
+            type="button"
+          >
+            <span>
+              禁 用
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions confirm.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="简单确认"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          简单确认
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="隐藏取消按钮"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          隐藏取消按钮
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="修改弹窗位置"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          修改弹窗位置
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          <span>
+            更多
+          </span>
+          <span
+            class="anticon"
+            role="img"
+          />
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions disable.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="正常按钮"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          正常按钮
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-6pcytd"
+        disabled=""
+        label="单条件禁用"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          单条件禁用
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-6pcytd"
+        disabled=""
+        label="多条件禁用 - 单禁用"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          多条件禁用 - 单禁用
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-6pcytd"
+        disabled=""
+        label="多条件禁用 - 多禁用"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          多条件禁用 - 多禁用
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          <span>
+            更多
+          </span>
+          <span
+            class="anticon"
+            role="img"
+          />
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions expand-more.tsx 1`] = `
+<div>
+  <p>
+    limit=2，展示 3 个 item
+  </p>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="按钮1"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          按钮1
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="按钮2"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          按钮2
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="按钮3"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          按钮3
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions hidden.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="正常按钮1"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          正常按钮1
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="正常按钮3"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          正常按钮3
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions nesting.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="按钮1"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          按钮1
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="按钮2"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          按钮2
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          <span>
+            更多
+          </span>
+          <span
+            class="anticon"
+            role="img"
+          />
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions table.tsx 1`] = `<div />`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions tooltip.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="hover 按钮1"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          hover 按钮1
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="hover 按钮2"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          hover 按钮2
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+        label="hover 按钮3"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          hover 按钮3
+        </span>
+      </button>
+    </div>
+    <span
+      class="ant-space-item-separator"
+    >
+      <div
+        class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+        role="separator"
+      />
+    </span>
+    <div
+      class="ant-space-item"
+    >
+      <button
+        class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+        style="padding: 0px; text-align: left;"
+        type="button"
+      >
+        <span>
+          <span>
+            更多
+          </span>
+          <span
+            class="anticon"
+            role="img"
+          />
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MsActions 组件 demo 测试 正确渲染 MsActions type.tsx 1`] = `
+<div>
+  <div
+    class="ant-space css-dev-only-do-not-override-xbngoj ant-space-vertical ant-space-gap-row-small ant-space-gap-col-small css-var-root"
+  >
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮1"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮1
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮2"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮2
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              <span>
+                更多
+              </span>
+              <span
+                class="anticon"
+                role="img"
+              />
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        style="column-gap: 10px; row-gap: 10px;"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            label="按钮1"
+            type="button"
+          >
+            <span>
+              按钮1
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            label="按钮2"
+            type="button"
+          >
+            <span>
+              按钮2
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-dropdown-trigger acss-qgh2or"
+            type="button"
+          >
+            <span>
+              <span>
+                更多
+              </span>
+              <span
+                class="anticon"
+                role="img"
+              />
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮1"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮1
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block acss-1v31ter"
+            label="按钮2"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span>
+              按钮2
+            </span>
+          </button>
+        </div>
+        <span
+          class="ant-space-item-separator"
+        >
+          <div
+            class="ant-divider css-dev-only-do-not-override-xbngoj css-var-root ant-divider-vertical ant-divider-rail"
+            role="separator"
+          />
+        </span>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-link ant-btn-color-link ant-btn-variant-link ant-btn-sm ant-btn-block ant-dropdown-trigger acss-1v31ter"
+            style="padding: 0px; text-align: left;"
+            type="button"
+          >
+            <span
+              class="anticon"
+              role="img"
+              style="margin-left: 0px;"
+            />
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ant-space-item"
+    >
+      <div
+        class="ant-space css-dev-only-do-not-override-xbngoj ant-space-horizontal ant-space-align-center ms-actions css-var-root"
+        style="column-gap: 10px; row-gap: 10px;"
+      >
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+            label="按钮1"
+            type="button"
+          >
+            <span>
+              按钮1
+            </span>
+          </button>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <span
+            class="ms-action-expend-last"
+          >
+            <button
+              class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined acss-qgh2or"
+              label="按钮2"
+              type="button"
+            >
+              <span>
+                按钮2
+              </span>
+            </button>
+          </span>
+        </div>
+        <div
+          class="ant-space-item"
+        >
+          <button
+            class="ant-btn css-dev-only-do-not-override-xbngoj css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined ant-dropdown-trigger ms-action-button-ellipsis acss-qgh2or"
+            style="margin-left: -11px;"
+            type="button"
+          >
+            <span
+              class="anticon"
+              role="img"
+              style="margin-left: 0px;"
+            />
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

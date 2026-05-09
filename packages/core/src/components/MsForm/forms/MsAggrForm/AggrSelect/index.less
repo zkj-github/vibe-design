@@ -1,0 +1,38 @@
+.aggr-select {
+  display: flex;
+  align-items: center;
+}
+
+.aggr-select-selector {
+  display: flex;
+  user-select: none;
+  cursor: pointer;
+}
+
+.aggr-select-value {
+  padding-left: 12px;
+  white-space: nowrap;
+  height: 30px;
+  line-height: 30px;
+}
+
+.aggr-select-icon {
+  height: 30px;
+  margin: 0 8px;
+  font-size: 10px;
+  transition: all 300ms;
+}
+
+.aggr-select-icon-up {
+  transform: rotate(180deg);
+}
+
+.aggr-select-icon-down {
+  transform: rotate(0deg);
+}
+
+.aggr-select-popover [class*='-dropdown-menu'] {
+  max-height: 256px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}

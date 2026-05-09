@@ -1,0 +1,40 @@
+import React from 'react';
+import { Card, Masonry } from '@vibe-design/react';
+
+import SemanticPreview from '../../../common/SemanticPreview';
+
+const locale = {
+  root: '根元素，设置相对定位、flex布局和瀑布流容器样式',
+  item: '条目元素，设置绝对定位、宽度计算、过渡动画和瀑布流项目样式',
+};
+
+const heights = [75, 50, 70, 60, 85, 75, 50].map((height, index) => ({
+  key: `item-${index}`,
+  data: height,
+}));
+
+const App: React.FC = () => {
+  return (
+    <SemanticPreview
+      componentName="Masonry"
+      semantics={[
+        { name: 'root', desc: locale.root },
+        { name: 'item', desc: locale.item },
+      ]}
+    >
+      <Masonry
+        columns={3}
+        gutter={16}
+        items={heights}
+        style={{ width: '100%' }}
+        itemRender={({ data, index }) => (
+          <Card size="small" style={{ height: data }}>
+            {index + 1}
+          </Card>
+        )}
+      />
+    </SemanticPreview>
+  );
+};
+
+export default App;

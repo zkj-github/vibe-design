@@ -1,0 +1,72 @@
+.ms-aggr-form {
+  margin-bottom: 0;
+}
+
+.ms-aggr-form-select-query {
+  width: 400px;
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  color: rgba(0, 0, 0, 0.88);
+  line-height: 1.5714285714285714;
+  border-radius: 6px 0 0 6px;
+  transition: all 0.2s;
+  background: rgba(15, 41, 115, 0.05);
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d9d9d9;
+  right: -1px;
+  z-index: 20;
+  height: 30px;
+
+  &:hover {
+    border-color: #4096ff;
+  }
+
+  &.ms-aggr-form-select-query-focused {
+    border-color: #1677ff;
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+    outline: 0;
+    background-color: #ffffff;
+  }
+
+  &.ms-aggr-form-select-query-disabled {
+    color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.04);
+    border-color: #d9d9d9;
+    box-shadow: none;
+    cursor: not-allowed;
+    opacity: 1;
+  }
+
+  [class*='-select']:not([class*='-select-customize-input']) [class*='-select-selector'] {
+    height: auto;
+    border: none;
+  }
+
+  [class*='-picker'] {
+    border: none;
+  }
+
+  [class*='-picker-input'] > input {
+    line-height: 1.5;
+  }
+}
+
+.ms-aggr-form .ms-aggr-form-select-query:hover {
+  z-index: 21;
+}
+
+.ms-aggr-form .ms-aggr-search-btn:hover {
+  z-index: 21;
+}
+
+.ms-aggr-form-input {
+  display: inline-block;
+  width: 100%;
+  padding-left: 0px;
+}
+
+.ms-aggr-search-icon {
+  color: rgba(0, 0, 0, 0.45);
+}

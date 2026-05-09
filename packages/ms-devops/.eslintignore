@@ -1,0 +1,14 @@
+# output
+dist
+lib
+coverage
+
+# lock
+pnpm-lock.yaml
+
+# 资源
+assets
+design
+
+scripts
+

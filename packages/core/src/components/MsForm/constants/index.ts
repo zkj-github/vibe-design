@@ -1,0 +1,65 @@
+/** 输入类型 */
+export const INPUT_VALUE_TYPES = ['text', 'number', 'password', 'search', 'ip'];
+
+/** 对象类型  */
+export const OBJECT_VALUE_TYPES = ['group', 'collapse', 'tab'];
+
+/** 列表类型 */
+export const LIST_VALUE_TYPES = ['formList', 'formTable', 'formTabs'];
+
+/** 日期类型 */
+export const DATE_VALUE_TYPES = [
+  'date',
+  'dateTime',
+  'dateWeek',
+  'dateMonth',
+  'dateQuarter',
+  'dateYear',
+  'dateRange',
+  'time',
+  'timeRange',
+];
+
+/** 选择器类型 */
+export const SELECT_VALUE_TYPES = [
+  'select',
+  'treeSelect',
+  'checkbox',
+  'radio',
+  'radioButton',
+  'switch',
+  'cascader',
+  'date',
+  'dateTime',
+  'dateWeek',
+  'dateMonth',
+  'dateQuarter',
+  'dateYear',
+  'dateRange',
+  'time',
+  'timeRange',
+  'autoComplete',
+  'user',
+  'userGroup',
+];
+
+/** 输入类组件分类，用来区分 placeholder 默认格式 */
+export const INPUT_PLACEHOLDER_VALUE_TYPES = ['text', 'textArea', 'number', 'password', 'search'];
+
+/** 选择类组件分类，用来区分 placeholder 默认格式 */
+export const SELECT_PLACEHOLDER_VALUE_TYPES = [
+  'select',
+  'treeSelect',
+  'cascader',
+  'date',
+  'dateTime',
+  'dateWeek',
+  'dateMonth',
+  'dateQuarter',
+  'dateYear',
+  'time',
+  'userGroup',
+];
+
+/** 使用组件原始宽度组件类型 */
+export const ORIGIN_WIDTH_VALUE_TYPES = ['switch', 'avatar', 'image'];

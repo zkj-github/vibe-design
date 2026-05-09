@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@msxf/request-ms": ["src"],
+      "@msxf/request-ms/*": ["src/*", "*"]
+    }
+  },
+  "include": [".fatherrc.ts", "src/**/*", "global.d.ts"],
+  "exclude": ["node_modules", "build", "scripts"]
+}
